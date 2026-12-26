@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 600">
+  <rect width="1200" height="600" fill="#3E2723"/>
+  <circle cx="930" cy="300" r="190" fill="#5D4037"/>
+  <circle cx="930" cy="300" r="145" fill="#F5EFE6"/>
+  <path d="M870 280 Q930 220 990 280 Q930 360 870 280 Z" fill="#8D6E63"/>
+  <text x="80" y="250" fill="#F5EFE6" font-family="Arial, sans-serif" font-size="54" font-weight="bold">Кофейня в Минске</text>
+  <text x="80" y="325" fill="#D7CCC8" font-family="Arial, sans-serif" font-size="28">Specialty-эспрессо, фильтр и свежая обжарка</text>
+</svg>

@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450">
+  <rect width="800" height="450" fill="#F5EFE6"/>
+  <rect x="240" y="120" width="320" height="230" rx="12" fill="#4E342E"/>
+  <rect x="382" y="120" width="36" height="230" fill="#D7CCC8"/>
+  <rect x="240" y="215" width="320" height="34" fill="#D7CCC8"/>
+  <text x="400" y="405" text-anchor="middle" fill="#3E2723" font-family="Arial, sans-serif" font-size="28" font-weight="bold">Подарочные наборы и сертификаты</text>
+</svg>

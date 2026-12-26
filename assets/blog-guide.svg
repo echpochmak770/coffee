@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450">
+  <rect width="800" height="450" fill="#3E2723"/>
+  <rect x="80" y="80" width="640" height="290" rx="16" fill="#FAF6F1"/>
+  <text x="120" y="190" fill="#3E2723" font-family="Arial, sans-serif" font-size="34" font-weight="bold">Гид по кофейному рынку Минска</text>
+  <text x="120" y="250" fill="#5D4037" font-family="Arial, sans-serif" font-size="22">Рейтинги, форматы заведений и выбор зерна</text>
+</svg>

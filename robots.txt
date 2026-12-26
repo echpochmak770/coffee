@@ -1,0 +1,9 @@
+User-agent: *
+Disallow: /admin/
+Disallow: /search/
+Disallow: /*?sort=
+Disallow: /*?filter=
+Disallow: /404.html
+
+Host: coffee-minsk.by
+Sitemap: https://coffee-minsk.by/sitemap.xml
